@@ -21,7 +21,7 @@ This project allows you to:
 
 ## Installation
 
-No installation required — pure standard library (Python 3.9+). Clone and import:
+No installation required - pure standard library (Python 3.9+). Clone and import:
 
 ```bash
 git clone https://github.com/Amarel-Taylor-Scott/rubric-eval-grader.git
@@ -164,6 +164,16 @@ Each result contains:
 - `max_score`: Maximum possible score
 - `breakdown`: List of per-rule results with details
 
+## Continuous 0-100 Analog Confidence Calibration
+
+Weighted multi-criterion rubric scores map directly onto continuous `0-100` Analog Confidence and Signal Strength scales rather than forcing evaluation into brittle binary gates alone:
+
+```python
+analog_confidence = round(100.0 * result["score"] / result["max_score"], 1) if result["max_score"] else 100.0
+```
+
+Comparing `analog_confidence` across alternative model drafts or candidate context signals surfaces continuous `0-100` Epistemic Contention whenever weighted criteria diverge.
+
 ## Testing
 
 ```bash
@@ -174,6 +184,17 @@ python3 -m pytest -q
 python3 -m unittest discover
 ```
 
+## Attribution & Prior Art
+
+See [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md) for foundational analytic rubric and schema-grading references and clean-room implementation notes.
+
+## Related Open-Core & Hosted Ecosystem
+
+- [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator) - MIT pure-stdlib composable Analog `0-100` Epistemic Org Brain generator with `37+` CLI subcommands, bidirectional Markdown/Obsidian vault sync, and zero-dependency STDIO + HTTP `/mcp/v1` MCP server.
+- [Interactive Playgrounds](https://amarel-taylor-scott.github.io/playgrounds/) - Browser-based Analog `0-100` Confidence, Signal Strength, and Contention playgrounds.
+- [Teleion Labs Policy Contradiction Grader](https://teleionlabs.com/grader) - Evaluate organizational policy contention and continuous `0-100` epistemic grounding.
+- [Teleion Labs Hosted Plans & Pricing](https://teleionlabs.com/pricing) - Managed Analog Org Brain and Policy Contradiction Shield tiers.
+
 ## License
 
-MIT License
+MIT License - see [LICENSE](LICENSE).

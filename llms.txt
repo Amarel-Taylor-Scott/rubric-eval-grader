@@ -1,0 +1,20 @@
+# rubric-eval-grader
+
+> Pure-stdlib Python micro-library (`eval_grader`) for evaluating LLM and agent outputs against declarative weighted rubrics (`required_keyword`, `forbidden_phrase`, `regex`, `json_schema`) with per-criterion breakdowns, summary reports, and continuous 0-100 Analog Confidence calibration.
+
+## Core Documentation & Modules
+
+- [README.md](README.md): Declarative rubric specification, Python API quickstart, continuous 0-100 Analog Confidence normalization, and test instructions.
+- [SKILL.md](SKILL.md): Agent skill quickstart, continuous 0-100 Analog Confidence and Epistemic Contention calibration notes, and guardrails.
+- [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md): Foundational analytic rubric assessment and declarative schema-validation references.
+- [LICENSE](LICENSE): MIT License.
+- [eval_grader/__init__.py](eval_grader/__init__.py): `Grader`, `RequiredKeywordRule`, `ForbiddenPhraseRule`, `RegexRule`, `JsonSchemaRule`, and `load_rubric`.
+- [example_usage.py](example_usage.py): Runnable end-to-end rubric evaluation example.
+- [test_eval_grader.py](test_eval_grader.py): Deterministic `pytest` / `unittest` verification suite.
+
+## Related Open-Core & Hosted Ecosystem
+
+- [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): MIT pure-stdlib composable Analog 0-100 Epistemic Org Brain generator with 37+ CLI subcommands, Obsidian vault sync, and STDIO + HTTP `/mcp/v1` MCP server.
+- [Interactive Playgrounds](https://amarel-taylor-scott.github.io/playgrounds/): Browser-based Analog 0-100 Confidence, Signal Strength, and Contention playgrounds.
+- [Teleion Labs Policy Contradiction Grader](https://teleionlabs.com/grader): Evaluate organizational policy contention on continuous 0-100 epistemic scales.
+- [Teleion Labs Hosted Plans & Pricing](https://teleionlabs.com/pricing): Managed Analog Org Brain and Policy Contradiction Shield tiers.
